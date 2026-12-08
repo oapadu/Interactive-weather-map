@@ -1,13 +1,13 @@
 {
   "layer": "precipitation",
   "source": "Keskkonnaagentuur (CC-BY 4.0): KAIA radari komposiit, GeoServer nowcasting",
-  "updated": "2026-10-15T08:27:41Z",
+  "updated": "2026-12-08T13:33:29Z",
   "projection": "EPSG:4326",
   "bounds": [
-    19.992505676766545,
-    56.288151550042855,
-    30.121694438437306,
-    61.50867591352509
+    17.860031691978744,
+    56.1118270076665,
+    29.839968415309617,
+    61.668445162570016
   ],
   "size": [
     1024,
@@ -19,250 +19,250 @@
   },
   "frames": [
     {
-      "timestamp": "2026-10-15T06:30:06Z",
+      "timestamp": "2026-12-08T11:35:03Z",
       "kind": "observed",
-      "url": "radar_20261015T063006Z.png",
-      "preview": "preview_20261015T063006Z.png"
+      "url": "radar_20261208T113503Z.png",
+      "preview": "preview_20261208T113503Z.png"
     },
     {
-      "timestamp": "2026-10-15T06:35:03Z",
+      "timestamp": "2026-12-08T11:40:01Z",
       "kind": "observed",
-      "url": "radar_20261015T063503Z.png",
-      "preview": "preview_20261015T063503Z.png"
+      "url": "radar_20261208T114001Z.png",
+      "preview": "preview_20261208T114001Z.png"
     },
     {
-      "timestamp": "2026-10-15T06:40:01Z",
+      "timestamp": "2026-12-08T11:45:06Z",
       "kind": "observed",
-      "url": "radar_20261015T064001Z.png",
-      "preview": "preview_20261015T064001Z.png"
+      "url": "radar_20261208T114506Z.png",
+      "preview": "preview_20261208T114506Z.png"
     },
     {
-      "timestamp": "2026-10-15T06:45:07Z",
+      "timestamp": "2026-12-08T11:50:03Z",
       "kind": "observed",
-      "url": "radar_20261015T064507Z.png",
-      "preview": "preview_20261015T064507Z.png"
+      "url": "radar_20261208T115003Z.png",
+      "preview": "preview_20261208T115003Z.png"
     },
     {
-      "timestamp": "2026-10-15T06:50:03Z",
+      "timestamp": "2026-12-08T11:55:01Z",
       "kind": "observed",
-      "url": "radar_20261015T065003Z.png",
-      "preview": "preview_20261015T065003Z.png"
+      "url": "radar_20261208T115501Z.png",
+      "preview": "preview_20261208T115501Z.png"
     },
     {
-      "timestamp": "2026-10-15T06:55:01Z",
+      "timestamp": "2026-12-08T12:00:06Z",
       "kind": "observed",
-      "url": "radar_20261015T065501Z.png",
-      "preview": "preview_20261015T065501Z.png"
+      "url": "radar_20261208T120006Z.png",
+      "preview": "preview_20261208T120006Z.png"
     },
     {
-      "timestamp": "2026-10-15T07:00:07Z",
+      "timestamp": "2026-12-08T12:05:03Z",
       "kind": "observed",
-      "url": "radar_20261015T070007Z.png",
-      "preview": "preview_20261015T070007Z.png"
+      "url": "radar_20261208T120503Z.png",
+      "preview": "preview_20261208T120503Z.png"
     },
     {
-      "timestamp": "2026-10-15T07:05:03Z",
+      "timestamp": "2026-12-08T12:10:01Z",
       "kind": "observed",
-      "url": "radar_20261015T070503Z.png",
-      "preview": "preview_20261015T070503Z.png"
+      "url": "radar_20261208T121001Z.png",
+      "preview": "preview_20261208T121001Z.png"
     },
     {
-      "timestamp": "2026-10-15T07:10:01Z",
+      "timestamp": "2026-12-08T12:15:06Z",
       "kind": "observed",
-      "url": "radar_20261015T071001Z.png",
-      "preview": "preview_20261015T071001Z.png"
+      "url": "radar_20261208T121506Z.png",
+      "preview": "preview_20261208T121506Z.png"
     },
     {
-      "timestamp": "2026-10-15T07:15:06Z",
+      "timestamp": "2026-12-08T12:20:03Z",
       "kind": "observed",
-      "url": "radar_20261015T071506Z.png",
-      "preview": "preview_20261015T071506Z.png"
+      "url": "radar_20261208T122003Z.png",
+      "preview": "preview_20261208T122003Z.png"
     },
     {
-      "timestamp": "2026-10-15T07:20:03Z",
+      "timestamp": "2026-12-08T12:25:01Z",
       "kind": "observed",
-      "url": "radar_20261015T072003Z.png",
-      "preview": "preview_20261015T072003Z.png"
+      "url": "radar_20261208T122501Z.png",
+      "preview": "preview_20261208T122501Z.png"
     },
     {
-      "timestamp": "2026-10-15T07:25:01Z",
+      "timestamp": "2026-12-08T12:30:07Z",
       "kind": "observed",
-      "url": "radar_20261015T072501Z.png",
-      "preview": "preview_20261015T072501Z.png"
+      "url": "radar_20261208T123007Z.png",
+      "preview": "preview_20261208T123007Z.png"
     },
     {
-      "timestamp": "2026-10-15T07:30:07Z",
+      "timestamp": "2026-12-08T12:35:03Z",
       "kind": "observed",
-      "url": "radar_20261015T073007Z.png",
-      "preview": "preview_20261015T073007Z.png"
+      "url": "radar_20261208T123503Z.png",
+      "preview": "preview_20261208T123503Z.png"
     },
     {
-      "timestamp": "2026-10-15T07:35:03Z",
+      "timestamp": "2026-12-08T12:40:01Z",
       "kind": "observed",
-      "url": "radar_20261015T073503Z.png",
-      "preview": "preview_20261015T073503Z.png"
+      "url": "radar_20261208T124001Z.png",
+      "preview": "preview_20261208T124001Z.png"
     },
     {
-      "timestamp": "2026-10-15T07:40:01Z",
+      "timestamp": "2026-12-08T12:45:06Z",
       "kind": "observed",
-      "url": "radar_20261015T074001Z.png",
-      "preview": "preview_20261015T074001Z.png"
+      "url": "radar_20261208T124506Z.png",
+      "preview": "preview_20261208T124506Z.png"
     },
     {
-      "timestamp": "2026-10-15T07:45:07Z",
+      "timestamp": "2026-12-08T12:50:03Z",
       "kind": "observed",
-      "url": "radar_20261015T074507Z.png",
-      "preview": "preview_20261015T074507Z.png"
+      "url": "radar_20261208T125003Z.png",
+      "preview": "preview_20261208T125003Z.png"
     },
     {
-      "timestamp": "2026-10-15T07:50:03Z",
+      "timestamp": "2026-12-08T12:55:01Z",
       "kind": "observed",
-      "url": "radar_20261015T075003Z.png",
-      "preview": "preview_20261015T075003Z.png"
+      "url": "radar_20261208T125501Z.png",
+      "preview": "preview_20261208T125501Z.png"
     },
     {
-      "timestamp": "2026-10-15T07:55:01Z",
+      "timestamp": "2026-12-08T13:00:06Z",
       "kind": "observed",
-      "url": "radar_20261015T075501Z.png",
-      "preview": "preview_20261015T075501Z.png"
+      "url": "radar_20261208T130006Z.png",
+      "preview": "preview_20261208T130006Z.png"
     },
     {
-      "timestamp": "2026-10-15T08:00:07Z",
+      "timestamp": "2026-12-08T13:05:03Z",
       "kind": "observed",
-      "url": "radar_20261015T080007Z.png",
-      "preview": "preview_20261015T080007Z.png"
+      "url": "radar_20261208T130503Z.png",
+      "preview": "preview_20261208T130503Z.png"
     },
     {
-      "timestamp": "2026-10-15T08:05:04Z",
+      "timestamp": "2026-12-08T13:10:01Z",
       "kind": "observed",
-      "url": "radar_20261015T080504Z.png",
-      "preview": "preview_20261015T080504Z.png"
+      "url": "radar_20261208T131001Z.png",
+      "preview": "preview_20261208T131001Z.png"
     },
     {
-      "timestamp": "2026-10-15T08:10:01Z",
+      "timestamp": "2026-12-08T13:15:07Z",
       "kind": "observed",
-      "url": "radar_20261015T081001Z.png",
-      "preview": "preview_20261015T081001Z.png"
+      "url": "radar_20261208T131507Z.png",
+      "preview": "preview_20261208T131507Z.png"
     },
     {
-      "timestamp": "2026-10-15T08:15:07Z",
+      "timestamp": "2026-12-08T13:20:03Z",
       "kind": "observed",
-      "url": "radar_20261015T081507Z.png",
-      "preview": "preview_20261015T081507Z.png"
+      "url": "radar_20261208T132003Z.png",
+      "preview": "preview_20261208T132003Z.png"
     },
     {
-      "timestamp": "2026-10-15T08:20:00Z",
+      "timestamp": "2026-12-08T13:25:00Z",
       "kind": "nowcast",
-      "url": "radar_20261015T082000Z.png",
-      "preview": "preview_20261015T082000Z.png"
+      "url": "radar_20261208T132500Z.png",
+      "preview": "preview_20261208T132500Z.png"
     },
     {
-      "timestamp": "2026-10-15T08:25:00Z",
+      "timestamp": "2026-12-08T13:30:00Z",
       "kind": "nowcast",
-      "url": "radar_20261015T082500Z.png",
-      "preview": "preview_20261015T082500Z.png"
+      "url": "radar_20261208T133000Z.png",
+      "preview": "preview_20261208T133000Z.png"
     },
     {
-      "timestamp": "2026-10-15T08:30:00Z",
+      "timestamp": "2026-12-08T13:35:00Z",
       "kind": "nowcast",
-      "url": "radar_20261015T083000Z.png",
-      "preview": "preview_20261015T083000Z.png"
+      "url": "radar_20261208T133500Z.png",
+      "preview": "preview_20261208T133500Z.png"
     },
     {
-      "timestamp": "2026-10-15T08:35:00Z",
+      "timestamp": "2026-12-08T13:40:00Z",
       "kind": "nowcast",
-      "url": "radar_20261015T083500Z.png",
-      "preview": "preview_20261015T083500Z.png"
+      "url": "radar_20261208T134000Z.png",
+      "preview": "preview_20261208T134000Z.png"
     },
     {
-      "timestamp": "2026-10-15T08:40:00Z",
+      "timestamp": "2026-12-08T13:45:00Z",
       "kind": "nowcast",
-      "url": "radar_20261015T084000Z.png",
-      "preview": "preview_20261015T084000Z.png"
+      "url": "radar_20261208T134500Z.png",
+      "preview": "preview_20261208T134500Z.png"
     },
     {
-      "timestamp": "2026-10-15T08:45:00Z",
+      "timestamp": "2026-12-08T13:50:00Z",
       "kind": "nowcast",
-      "url": "radar_20261015T084500Z.png",
-      "preview": "preview_20261015T084500Z.png"
+      "url": "radar_20261208T135000Z.png",
+      "preview": "preview_20261208T135000Z.png"
     },
     {
-      "timestamp": "2026-10-15T08:50:00Z",
+      "timestamp": "2026-12-08T13:55:00Z",
       "kind": "nowcast",
-      "url": "radar_20261015T085000Z.png",
-      "preview": "preview_20261015T085000Z.png"
+      "url": "radar_20261208T135500Z.png",
+      "preview": "preview_20261208T135500Z.png"
     },
     {
-      "timestamp": "2026-10-15T08:55:00Z",
+      "timestamp": "2026-12-08T14:00:00Z",
       "kind": "nowcast",
-      "url": "radar_20261015T085500Z.png",
-      "preview": "preview_20261015T085500Z.png"
+      "url": "radar_20261208T140000Z.png",
+      "preview": "preview_20261208T140000Z.png"
     },
     {
-      "timestamp": "2026-10-15T09:00:00Z",
+      "timestamp": "2026-12-08T14:05:00Z",
       "kind": "nowcast",
-      "url": "radar_20261015T090000Z.png",
-      "preview": "preview_20261015T090000Z.png"
+      "url": "radar_20261208T140500Z.png",
+      "preview": "preview_20261208T140500Z.png"
     },
     {
-      "timestamp": "2026-10-15T09:05:00Z",
+      "timestamp": "2026-12-08T14:10:00Z",
       "kind": "nowcast",
-      "url": "radar_20261015T090500Z.png",
-      "preview": "preview_20261015T090500Z.png"
+      "url": "radar_20261208T141000Z.png",
+      "preview": "preview_20261208T141000Z.png"
     },
     {
-      "timestamp": "2026-10-15T09:10:00Z",
+      "timestamp": "2026-12-08T14:15:00Z",
       "kind": "nowcast",
-      "url": "radar_20261015T091000Z.png",
-      "preview": "preview_20261015T091000Z.png"
+      "url": "radar_20261208T141500Z.png",
+      "preview": "preview_20261208T141500Z.png"
     },
     {
-      "timestamp": "2026-10-15T09:15:00Z",
+      "timestamp": "2026-12-08T14:20:00Z",
       "kind": "nowcast",
-      "url": "radar_20261015T091500Z.png",
-      "preview": "preview_20261015T091500Z.png"
+      "url": "radar_20261208T142000Z.png",
+      "preview": "preview_20261208T142000Z.png"
     },
     {
-      "timestamp": "2026-10-15T09:20:00Z",
+      "timestamp": "2026-12-08T14:25:00Z",
       "kind": "nowcast",
-      "url": "radar_20261015T092000Z.png",
-      "preview": "preview_20261015T092000Z.png"
+      "url": "radar_20261208T142500Z.png",
+      "preview": "preview_20261208T142500Z.png"
     },
     {
-      "timestamp": "2026-10-15T09:25:00Z",
+      "timestamp": "2026-12-08T14:30:00Z",
       "kind": "nowcast",
-      "url": "radar_20261015T092500Z.png",
-      "preview": "preview_20261015T092500Z.png"
+      "url": "radar_20261208T143000Z.png",
+      "preview": "preview_20261208T143000Z.png"
     },
     {
-      "timestamp": "2026-10-15T09:30:00Z",
+      "timestamp": "2026-12-08T14:35:00Z",
       "kind": "nowcast",
-      "url": "radar_20261015T093000Z.png",
-      "preview": "preview_20261015T093000Z.png"
+      "url": "radar_20261208T143500Z.png",
+      "preview": "preview_20261208T143500Z.png"
     },
     {
-      "timestamp": "2026-10-15T09:35:00Z",
+      "timestamp": "2026-12-08T14:40:00Z",
       "kind": "nowcast",
-      "url": "radar_20261015T093500Z.png",
-      "preview": "preview_20261015T093500Z.png"
+      "url": "radar_20261208T144000Z.png",
+      "preview": "preview_20261208T144000Z.png"
     },
     {
-      "timestamp": "2026-10-15T09:40:00Z",
+      "timestamp": "2026-12-08T14:45:00Z",
       "kind": "nowcast",
-      "url": "radar_20261015T094000Z.png",
-      "preview": "preview_20261015T094000Z.png"
+      "url": "radar_20261208T144500Z.png",
+      "preview": "preview_20261208T144500Z.png"
     },
     {
-      "timestamp": "2026-10-15T09:45:00Z",
+      "timestamp": "2026-12-08T14:50:00Z",
       "kind": "nowcast",
-      "url": "radar_20261015T094500Z.png",
-      "preview": "preview_20261015T094500Z.png"
+      "url": "radar_20261208T145000Z.png",
+      "preview": "preview_20261208T145000Z.png"
     },
     {
-      "timestamp": "2026-10-15T09:50:00Z",
+      "timestamp": "2026-12-08T14:55:00Z",
       "kind": "nowcast",
-      "url": "radar_20261015T095000Z.png",
-      "preview": "preview_20261015T095000Z.png"
+      "url": "radar_20261208T145500Z.png",
+      "preview": "preview_20261208T145500Z.png"
     }
   ]
 }
