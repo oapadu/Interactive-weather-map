@@ -3,7 +3,8 @@ Ilmaandmete "backend" UE jaoks: uuendab radarit iga 5 min järel ja jagab out_ra
 
   python serve_weather.py
 
-Seejärel UE-s:   http://localhost:8000/blobs.json   (ja meta.json, radar_*.png, lightning.json)
+Seejärel UE-s:   http://localhost:8000/clouds.txt  (radari järgi pilved)
+                 http://localhost:8000/blobs.txt   (üks väärtus linna kohta)
 Brauseris:       http://localhost:8000/viewer.html
 Peata: Ctrl+C
 
@@ -18,6 +19,7 @@ from datetime import datetime
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 
 import make_blobs
+import make_clouds
 import radar2png
 
 PORT = 8000
@@ -37,6 +39,12 @@ def update_once():
         make_blobs.main()
     except SystemExit as e:
         print(f"make_blobs: {e}")
+    except Exception:
+        traceback.print_exc()
+    try:
+        make_clouds.main()
+    except SystemExit as e:
+        print(f"make_clouds: {e}")
     except Exception:
         traceback.print_exc()
 
